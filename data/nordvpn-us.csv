@@ -1,0 +1,7 @@
+date_read,provider,market,currency,plan,term_months,intro_monthly_usd,intro_total_usd,renewal_annual_usd,note
+2026-11-28,NordVPN,US,USD,Basic,27,2.72,73.44,139.08,
+2026-11-28,NordVPN,US,USD,Complete,27,3.63,98.01,219.48,
+2026-11-28,NordVPN,US,USD,Prime,27,5.44,146.88,301.08,Sold as Complete Max on this date; renamed to Prime by the next reading.
+2026-12-02,NordVPN,US,USD,Basic,27,2.99,80.73,139.08,
+2026-12-02,NordVPN,US,USD,Complete,27,3.99,107.73,219.48,
+2026-12-02,NordVPN,US,USD,Prime,27,6.99,188.73,296.28,Renewal fell from 301.08 at the same time the intro price rose.
