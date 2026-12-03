@@ -1,0 +1,84 @@
+{
+  "dataset": "vpn-price-history",
+  "source": "https://isvpnworth.com/nordvpn-pricing",
+  "method": "https://isvpnworth.com/how-we-test-vpns",
+  "currency": "USD",
+  "market": "US",
+  "tax": "excluded",
+  "licence": "CC0-1.0",
+  "collected_by": "manual reading of the provider's checkout page, dated per row",
+  "records": [
+    {
+      "date_read": "2026-11-28",
+      "provider": "NordVPN",
+      "market": "US",
+      "currency": "USD",
+      "plan": "Basic",
+      "term_months": 27,
+      "intro_monthly_usd": 2.72,
+      "intro_total_usd": 73.44,
+      "renewal_annual_usd": 139.08,
+      "note": ""
+    },
+    {
+      "date_read": "2026-11-28",
+      "provider": "NordVPN",
+      "market": "US",
+      "currency": "USD",
+      "plan": "Complete",
+      "term_months": 27,
+      "intro_monthly_usd": 3.63,
+      "intro_total_usd": 98.01,
+      "renewal_annual_usd": 219.48,
+      "note": ""
+    },
+    {
+      "date_read": "2026-11-28",
+      "provider": "NordVPN",
+      "market": "US",
+      "currency": "USD",
+      "plan": "Prime",
+      "term_months": 27,
+      "intro_monthly_usd": 5.44,
+      "intro_total_usd": 146.88,
+      "renewal_annual_usd": 301.08,
+      "note": "Sold as Complete Max on this date; renamed to Prime by the next reading."
+    },
+    {
+      "date_read": "2026-12-02",
+      "provider": "NordVPN",
+      "market": "US",
+      "currency": "USD",
+      "plan": "Basic",
+      "term_months": 27,
+      "intro_monthly_usd": 2.99,
+      "intro_total_usd": 80.73,
+      "renewal_annual_usd": 139.08,
+      "note": ""
+    },
+    {
+      "date_read": "2026-12-02",
+      "provider": "NordVPN",
+      "market": "US",
+      "currency": "USD",
+      "plan": "Complete",
+      "term_months": 27,
+      "intro_monthly_usd": 3.99,
+      "intro_total_usd": 107.73,
+      "renewal_annual_usd": 219.48,
+      "note": ""
+    },
+    {
+      "date_read": "2026-12-02",
+      "provider": "NordVPN",
+      "market": "US",
+      "currency": "USD",
+      "plan": "Prime",
+      "term_months": 27,
+      "intro_monthly_usd": 6.99,
+      "intro_total_usd": 188.73,
+      "renewal_annual_usd": 296.28,
+      "note": "Renewal fell from 301.08 at the same time the intro price rose."
+    }
+  ]
+}
