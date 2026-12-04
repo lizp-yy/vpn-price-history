@@ -59,4 +59,9 @@ running a promotion change.
 
 ## Licence
 
-Data: CC0 1.0 — public domain, use it however you like.
+Data: CC0 1.0 — public domain, use it however you like. The full legal text is in
+[`LICENSE`](LICENSE); it covers everything under `data/`. Attribution is not required,
+though the citation above is what makes the figures checkable.
+
+No warranty. These are observations made on the dates stated, not a promise about the
+price you will be charged. Verify at the provider's checkout before buying.
