@@ -46,10 +46,15 @@ No scraping, no affiliate feed, no third-party price API. The method is describe
 
 ## Citing this
 
-If you use these figures, cite the row and the date, for example: "NordVPN Basic, US store,
-$2.99/month for the first 27 months, renewing at $139.08/year (read 2 December 2026)."
-A link back to this repository or to
-[the pricing page](https://isvpnworth.com/nordvpn-pricing) is appreciated but not required.
+The **Cite this repository** button in GitHub's sidebar generates a ready-to-paste citation
+from `CITATION.cff`. Its preferred citation points to
+[the pricing page](https://isvpnworth.com/nordvpn-pricing), which is kept current and carries
+the editorial context; this repository is the dated record behind the numbers.
+
+If you quote a figure directly, cite the row and the date, for example: "NordVPN Basic, US
+store, $2.99/month for the first 27 months, renewing at $139.08/year (read 2 December 2026)."
+A link to the [pricing page](https://isvpnworth.com/nordvpn-pricing) or to this repository is
+appreciated but not required — the data is CC0.
 
 ## Updates
 

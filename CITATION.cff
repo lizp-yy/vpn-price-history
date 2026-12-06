@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these figures, cite the dated reading. GitHub's Cite this repository button produces a ready-to-paste citation."
+title: "VPN price history"
+abstract: >-
+  Point-of-sale VPN subscription prices, including first-term and renewal figures,
+  recorded from the provider's own checkout with the date of each reading.
+authors:
+  - family-names: Li
+    given-names: Andy
+url: "https://github.com/lizp-yy/vpn-price-history"
+license: CC0-1.0
+date-released: 2026-12-06
+preferred-citation:
+  type: article
+  title: "NordVPN Pricing 2026: Renewal Price & Real Cost"
+  authors:
+    - family-names: Li
+      given-names: Andy
+  url: "https://isvpnworth.com/nordvpn-pricing"
+  year: 2026
