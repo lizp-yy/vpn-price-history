@@ -13,6 +13,7 @@ separately from the number used to sell the plan. This repository keeps both, da
 |---|---|
 | `data/nordvpn-us.csv` | NordVPN plans in the US store, one row per plan per reading |
 | `data/nordvpn-us.json` | The same records, structured, with the reading method attached |
+| `data/nordvpn-eur.csv` | NordVPN plans read in euros, with gross totals where the checkout was set to France |
 
 ## Columns
 
@@ -27,8 +28,18 @@ separately from the number used to sell the plan. This repository keeps both, da
   customer actually pays from year two onward.
 - `note` — anything needed to read the row correctly.
 
-All figures are **before tax**, in USD, from the US store. Other regions and currencies
-differ, sometimes a lot.
+All figures in `nordvpn-us.*` are **before tax**, in USD, from the US store. Other regions
+and currencies differ, sometimes a lot.
+
+`nordvpn-eur.csv` uses the same shape with euro column names and three extra fields:
+
+- `intro_total_eur_incl_vat` — the first-term total shown after France is selected as the
+  tax jurisdiction at checkout (20 % VAT). Blank on readings where no jurisdiction was set;
+  no gross figure is inferred.
+- `vat_rate_pct` — 20 on those rows, blank otherwise.
+- `checkout_exit` — the network exit country used for the reading. NordVPN varies offers by
+  country, so a date alone is not enough to reproduce a figure. `market` is `FR` because the
+  VAT jurisdiction is France, even when the exit was China or Japan.
 
 ## How it is collected
 
@@ -40,7 +51,9 @@ No scraping, no affiliate feed, no third-party price API. The method is describe
 ## What this data cannot tell you
 
 - It is not a real-time price. If the newest row is a month old, the checkout may disagree.
-- It does not include taxes, which are added at checkout and vary by jurisdiction.
+- The US readings do not include taxes, which are added at checkout and vary by jurisdiction.
+  The euro file includes a gross column only for readings where France was explicitly set as
+  the tax jurisdiction; blank cells mean "not captured", not "zero tax".
 - It says nothing about whether a plan is worth buying. That judgement is editorial, and it
   lives on the site rather than here.
 
@@ -53,8 +66,11 @@ the editorial context; this repository is the dated record behind the numbers.
 
 If you quote a figure directly, cite the row and the date, for example: "NordVPN Basic, US
 store, $2.99/month for the first 27 months, renewing at $139.08/year (read 2 December 2026)."
-A link to the [pricing page](https://isvpnworth.com/nordvpn-pricing) or to this repository is
-appreciated but not required — the data is CC0.
+For a euro reading, state the tax basis as well: "NordVPN Basic, 2,99 €/month for the first
+27 months (80,73 € net, 96,88 € incl. 20 % French VAT), renewing at 139,08 €/year (read 7
+December 2026, checkout exit Japan)." A link to the
+[pricing page](https://isvpnworth.com/nordvpn-pricing) or to this repository is appreciated
+but not required — the data is CC0.
 
 ## Updates
 

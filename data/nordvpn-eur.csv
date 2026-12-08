@@ -1,0 +1,13 @@
+date_read,provider,market,currency,plan,term_months,intro_monthly_eur,intro_total_eur,intro_total_eur_incl_vat,renewal_annual_eur,vat_rate_pct,checkout_exit,note
+2026-12-04,NordVPN,FR,EUR,Basic,27,2.99,80.73,,139.08,,China,Gross total not captured on this date; no tax jurisdiction was set at checkout.
+2026-12-04,NordVPN,FR,EUR,Complete,27,3.99,107.73,,219.48,,China,Gross total not captured on this date; no tax jurisdiction was set at checkout.
+2026-12-04,NordVPN,FR,EUR,Premium Max,27,5.99,161.73,,301.08,,China,Top tier was sold as Premium Max on this date and renamed Prime by 7 Dec; gross total not captured.
+2026-12-06,NordVPN,FR,EUR,Basic,27,2.72,73.44,,139.08,,Japan,Gross total not captured on this date; no tax jurisdiction was set at checkout.
+2026-12-06,NordVPN,FR,EUR,Complete,27,3.63,98.01,,219.48,,Japan,Gross total not captured on this date; no tax jurisdiction was set at checkout.
+2026-12-06,NordVPN,FR,EUR,Premium Max,27,5.44,146.88,,301.08,,Japan,Top tier was sold as Premium Max on this date and renamed Prime by 7 Dec; gross total not captured.
+2026-12-07,NordVPN,FR,EUR,Basic,27,2.99,80.73,96.88,139.08,20,Japan,Gross figure calculated at checkout with France as the tax jurisdiction.
+2026-12-07,NordVPN,FR,EUR,Complete,27,3.99,107.73,129.28,219.48,20,Japan,Gross figure calculated at checkout with France as the tax jurisdiction.
+2026-12-07,NordVPN,FR,EUR,Prime,27,6.99,188.73,226.48,296.28,20,Japan,Top tier renamed Prime on this date; renewal fell from 301.08 to 296.28.
+2026-12-08,NordVPN,FR,EUR,Basic,27,2.72,73.44,88.13,139.08,20,Japan,Promotion back to the 6 Dec level.
+2026-12-08,NordVPN,FR,EUR,Complete,27,3.63,98.01,117.61,219.48,20,Japan,Promotion back to the 6 Dec level.
+2026-12-08,NordVPN,FR,EUR,Prime,27,,,,,20,Japan,"Checkout errored on 8 Dec on both the DE and FR paths; no fresh reading. Figures carried on the site are from 7 Dec (6.99 monthly, 188.73 total, 226.48 incl. VAT, 296.28 renewal) and are deliberately not recorded as an 8 Dec observation."
